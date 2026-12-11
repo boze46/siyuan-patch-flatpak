@@ -53,14 +53,14 @@ modules:
         dest: siyuan
         only-arches: [x86_64]
         strip-components: 1
-        url: https://github.com/MohamedElashri/siyuan-patch/releases/download/v3.8.12/siyuan-v3.8.12-linux.tar.gz
-        sha256: 92a3913521117a10826816b276910462bcdfd2d5f10e745ff860a5fe43f8d620
+        url: https://github.com/MohamedElashri/siyuan-patch/releases/download/v3.9.0/siyuan-v3.9.0-linux.tar.gz
+        sha256: 4f4ce3cae676bda2ff979841f00cd22cddc6fefc797ea6113d4991237f6c0aa1
       - type: archive
         dest: siyuan
         only-arches: [aarch64]
         strip-components: 1
-        url: https://github.com/MohamedElashri/siyuan-patch/releases/download/v3.8.12/siyuan-v3.8.12-linux-arm64.tar.gz
-        sha256: e07fece6a26268b9702260606348c4ae03243cb1bc351c95c59813a83743b5ff
+        url: https://github.com/MohamedElashri/siyuan-patch/releases/download/v3.9.0/siyuan-v3.9.0-linux-arm64.tar.gz
+        sha256: dbd0b862f458a19ea04592e5173d86b0c4b000e92f55404002adbd5afb3b2f09
       - type: file
         path: io.github.MohamedElashri.SiYuan.desktop
       - type: file
